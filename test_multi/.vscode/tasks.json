@@ -7,14 +7,31 @@
       "command": "powershell.exe",
       "args": [
         "-NoProfile",
-        "-ExecutionPolicy", "Bypass",
-        "-File", "${workspaceFolder}\\.vscode\\build.ps1",
-        "-Src", "${file}"
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\build.ps1",
+        "-Src",
+        "${file}"
       ],
-      "group": { "kind": "build", "isDefault": true },
-      "problemMatcher": ["$gcc"],
-      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
-      "options": { "env": { "TEMP": "D:\\msys64\\tmp", "TMP": "D:\\msys64\\tmp" } }
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "options": {
+        "env": {
+          "TEMP": "D:\\msys64\\tmp",
+          "TMP": "D:\\msys64\\tmp"
+        }
+      }
     }
   ]
 }
