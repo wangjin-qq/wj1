@@ -1,0 +1,9 @@
+# 忽略编译产物与软件目录
+Dev-Cpp/
+*.exe
+*.o
+*.obj
+*.out
+*.gch
+*.log
+*.lnk
